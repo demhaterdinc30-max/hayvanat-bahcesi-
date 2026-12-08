@@ -1,1 +1,83 @@
 
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hayvanat Bahçem</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #b8edaa;
+  text-align: center;
+}
+header {
+  background: #248b45;
+  color: white;
+  padding: 20px;
+}
+.animal {
+  background: white;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 15px;
+  display: inline-block;
+  width: 130px;
+}
+.animal span {
+  font-size: 55px;
+}
+button {
+  background: #248b45;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>🦁 Hayvanat Bahçem 🐘</h1>
+<p>Hayvanları keşfet ve besle!</p>
+</header>
+
+<h2>Hayvanlarımız</h2>
+
+<div class="animal">
+<span>🦁</span>
+<h3>Aslan</h3>
+<p id="lion">Aç</p>
+<button onclick="feed('lion')">Besle 🍖</button>
+</div>
+
+<div class="animal">
+<span>🐘</span>
+<h3>Fil</h3>
+<p id="elephant">Aç</p>
+<button onclick="feed('elephant')">Besle 🌿</button>
+</div>
+
+<div class="animal">
+<span>🦒</span>
+<h3>Zürafa</h3>
+<p id="giraffe">Aç</p>
+<button onclick="feed('giraffe')">Besle 🥕</button>
+</div>
+
+<div class="animal">
+<span>🐵</span>
+<h3>Maymun</h3>
+<p id="monkey">Aç</p>
+<button onclick="feed('monkey')">Besle 🍌</button>
+</div>
+
+<script>
+function feed(animal) {
+ document.getElementById(animal).innerText = "Tok 😋";
+}
+</script>
+</body>
+</html>
